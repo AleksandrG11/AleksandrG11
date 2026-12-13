@@ -19,12 +19,26 @@ Interests: AI-assisted software development, model orchestration, business autom
 
 The public demos include AI-assisted code and are identified as prototypes. They do not represent independently authored research discoveries, production deployments, real customer outcomes or existing Grok integration.
 
-## Computational mathematics — public research outputs
+## Computational research — public evidence and review
 
-- **Latin squares:** explicit order-10 example, absolute determinant 36,990,043,200; [Hexagon preprint](https://hexagonmath.org/2612.01277v1), [Zenodo technical note and exact verifiers](https://doi.org/10.5281/zenodo.25070622). Improvement of 0.351147% relative to the August 2026 OEIS example; maximum and current priority not established.
-- **Pair coverings:** [two explicit 36-block constructions](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-11-coverings) for 58 and 63 points, with full pair coverage and quotient reconstruction verified computationally.
-- **Lower-bound candidates:** [51-case mathematical review package](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-11-lower-bounds). Computational checks passed; independent review of the proof is outstanding.
+[Full research index](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research) · [ORCID](https://orcid.org/0009-0005-1975-9900)
 
-[ORCID research profile](https://orcid.org/0009-0005-1975-9900) · [Open invitation to independent mathematical review](https://github.com/AleksandrG11/pair-covering-design-lab/issues/1).
+| Research output | Evidence and current scope |
+| --- | --- |
+| Latin-square determinant, order 10 | Explicit witness **36,990,043,200**, 0.351147% above the August 2026 OEIS example. [Hexagon](https://hexagonmath.org/2612.01277v1) · [Zenodo](https://doi.org/10.5281/zenodo.25070622) · [Lean proof](https://github.com/AleksandrG11/latin-det10-formal) · [Successful three-kernel verification](https://github.com/AleksandrG11/latin-det10-formal/actions/runs/49086435722). Existence is machine-checked; maximality and historical priority are not established. |
+| Pair-covering constructions | [Two 36-block witnesses](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-11-coverings) for 58 and 63 points. The numerical bounds were previously known; the comparison concerns specific existing examples. |
+| Covering lower-bound candidates | C(36,7,2) = 33 and C(49,8,2) ≥ 45 are candidate claims, not accepted theorems. [Exact 51-branch audit](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-13-covering-analytic-audit). |
+| Further Latin-square search | [Q12 finite-candidate exclusions](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-12-q12-final-sector) · [Q13 fixed-matrix exclusions](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-13-q13-snapshot). These do not prove a global maximum. |
+| Physics | [Finite Ising disorder benchmark](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-12-ising-disorder); no thermodynamic-limit claim. |
+| Chemistry | [QM9 energy benchmark](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-12-qm9-benchmark) · [QMugs fixed-budget conformer benchmark](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-12-qmugs-budget); independent external validation pending. |
+| Astronomy | [TESS model-comparison vetting](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-12-tess-vetting); no new astronomical object claimed. |
+| Geography | [Bathymetry gap-reconstruction benchmark](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-12-bathymetry-benchmark); no new physical discovery claimed. |
+| Economics | [Historical prediction-interval benchmark](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-12-economic-intervals); prospective validation pending. |
 
-Research outputs involve substantial AI assistance. Contributor role: project administration. Repository moderation is not peer review, and independent human verification has not yet been established.
+### Independent review
+
+Public catalogue suggestions: [Latin determinant #1](https://github.com/icyklop/ai-math-catalogue/issues/1) and [covering bounds #2](https://github.com/icyklop/ai-math-catalogue/issues/2). [General open review thread](https://github.com/AleksandrG11/pair-covering-design-lab/issues/1).
+
+Research outputs involve substantial AI assistance. Contributor role: project administration. Machine verification, public repositories, moderation, and DOI registration are distinct from independent human review. No independent human verification or peer-reviewed acceptance is claimed.
+
+Evidence status updated 13 December 2026.
