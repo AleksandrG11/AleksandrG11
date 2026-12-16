@@ -25,6 +25,7 @@ The public demos include AI-assisted code and are identified as prototypes. They
 
 | Research output | Evidence and current scope |
 | --- | --- |
+| **Ternary quantum error-correcting codes — connected graph covers** | [Research preprint, DOI 10.5281/zenodo.25306487](https://doi.org/10.5281/zenodo.25306487) · [Proof and reproduction guide](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-16-strict-ternary-bicycle-covers). Proposed strict 3+3 infinite family, fixed degree-three cover, base distance unbounded and cover distance six. Hexagon submission 2612.03066 pending moderation; external mathematical review pending. |
 | Generalized BB quantum error-correcting codes | [16 Dec 2026 analytic drafts](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-16-bicycle-cover-distance): potential fixed-degree cover counterexample family, including an exact ternary parameter refinement; AI-assisted, unrefereed; no priority or strict 3+3 claim. |
 | Latin-square determinant, order 10 | Explicit witness **36,990,043,200**, 0.351147% above the August 2026 OEIS example. [Hexagon](https://hexagonmath.org/2612.01277v1) · [Zenodo](https://doi.org/10.5281/zenodo.25070622) · [Lean proof](https://github.com/AleksandrG11/latin-det10-formal) · [Successful three-kernel verification](https://github.com/AleksandrG11/latin-det10-formal/actions/runs/49086435722). Existence is machine-checked; maximality and historical priority are not established. |
 | Pair-covering constructions | [Two 36-block witnesses](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-11-coverings) for 58 and 63 points. The numerical bounds were previously known; the comparison concerns specific existing examples. |
@@ -42,4 +43,4 @@ Public catalogue suggestions: [Latin determinant #1](https://github.com/icyklop/
 
 Research outputs involve substantial AI assistance. Contributor role: project administration. Machine verification, public repositories, moderation, and DOI registration are distinct from independent human review. No independent human verification or peer-reviewed acceptance is claimed.
 
-Evidence status updated 13 December 2026.
+Evidence status updated 16 December 2026.
