@@ -25,6 +25,7 @@ The public demos include AI-assisted code and are identified as prototypes. They
 
 | Research output | Evidence and current scope |
 | --- | --- |
+| Generalized BB quantum error-correcting codes | [16 Dec 2026 analytic drafts](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-16-bicycle-cover-distance): potential fixed-degree cover counterexample family, including an exact ternary parameter refinement; AI-assisted, unrefereed; no priority or strict 3+3 claim. |
 | Latin-square determinant, order 10 | Explicit witness **36,990,043,200**, 0.351147% above the August 2026 OEIS example. [Hexagon](https://hexagonmath.org/2612.01277v1) · [Zenodo](https://doi.org/10.5281/zenodo.25070622) · [Lean proof](https://github.com/AleksandrG11/latin-det10-formal) · [Successful three-kernel verification](https://github.com/AleksandrG11/latin-det10-formal/actions/runs/49086435722). Existence is machine-checked; maximality and historical priority are not established. |
 | Pair-covering constructions | [Two 36-block witnesses](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-11-coverings) for 58 and 63 points. The numerical bounds were previously known; the comparison concerns specific existing examples. |
 | Covering lower-bound candidates | C(36,7,2) = 33 and C(49,8,2) ≥ 45 are candidate claims, not accepted theorems. [Exact 51-branch audit](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research/2026-12-13-covering-analytic-audit). |
