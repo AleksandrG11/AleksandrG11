@@ -21,6 +21,12 @@ The public demos include AI-assisted code and are identified as prototypes. They
 
 ## Computational research — public evidence and review
 
+**Papyrus surfaces** · [Explore all 40 fragments](https://aleksandrg11.github.io/papyrus-preview/) · [Download the measurements](https://zenodo.org/records/25803330) · [Reproduce the summaries](https://github.com/AleksandrG11/papyrus-preview/releases/tag/v1.0.0)
+
+The early mask arrived 50 seconds sooner on average in 16 inference runs. It scored lower on 12 of 16 fragments. The interactive report shows where the shortcut breaks down.
+
+**Experiments for schools** · [Find a hidden river channel](https://aleksandrg11.github.io/pair-covering-design-lab/soundings.html) · [Can a city gain canopy while a street loses shade?](https://aleksandrg11.github.io/pair-covering-design-lab/canopy.html)
+
 [Can every pair meet in 36 meetings?](https://aleksandrg11.github.io/pair-covering-design-lab/) Try the two schedules for 58 and 63 people, then remove a meeting to see who misses out. [MathWorld](https://mathworld.wolfram.com/CoveringDesign.html)
 
 [Full research index](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research) · [ORCID](https://orcid.org/0009-0005-1975-9900)
