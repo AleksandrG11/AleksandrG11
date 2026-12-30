@@ -21,6 +21,8 @@ The public demos include AI-assisted code and are identified as prototypes. They
 
 ## Computational research — public evidence and review
 
+[Can every pair meet in 36 meetings?](https://aleksandrg11.github.io/pair-covering-design-lab/) Try the two schedules for 58 and 63 people, then remove a meeting to see who misses out. [MathWorld](https://mathworld.wolfram.com/CoveringDesign.html)
+
 [Full research index](https://github.com/AleksandrG11/pair-covering-design-lab/tree/main/research) · [ORCID](https://orcid.org/0009-0005-1975-9900)
 
 | Research output | Evidence and current scope |
